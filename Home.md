@@ -1,6 +1,3 @@
-# Technical Design Document
-***
-# [Incremental Game]
-
+Selamat Datang ke Wiki dari Implementasi Firebase dari Incremental Game .
 
 
